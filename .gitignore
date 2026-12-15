@@ -1,0 +1,10 @@
+# 你自己的需求材料和生成结果不要提交
+input/
+output/
+learn/
+__pycache__/
+*.pyc
+.env
+# 真实项目口径含业务数据，默认不提交；只提交模板和示例
+projects/*
+!projects/README.md
