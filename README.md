@@ -1,4 +1,4 @@
-# ai-testcase-gen · AI 测试用例生成规则套件
+# AI-Auto-Testcase · AI 测试用例生成规则套件
 
 一套让 AI（Cursor、Claude、ChatGPT 等任何能读文件的 AI）**按你的习惯**从需求生成功能测试用例的规则 + 小脚本。
 
@@ -38,7 +38,7 @@
 ## 目录
 
 ```
-ai-testcase-gen/
+AI-Auto-Testcase/
 ├── README.md
 ├── LICENSE
 ├── rules/
@@ -77,7 +77,7 @@ ai-testcase-gen/
 
 ```bash
 git clone <本仓库>
-cd ai-testcase-gen
+cd AI-Auto-Testcase
 pip install -r scripts/requirements.txt   # 只有转 xlsx 需要 openpyxl；Python 3.8+
 ```
 
