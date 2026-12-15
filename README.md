@@ -146,3 +146,17 @@ python scripts/convert_xmind_to_excel.py /tmp/demo.xmind /tmp
 ## 许可
 
 MIT，见 `LICENSE`。
+
+<div align="center">
+
+# Huizhi AI Lab · About Us
+汇智 AI 创新部 · 关于我们
+
+**A small team in China building AI applications — focused on putting AI to work in real scenarios, for everyone. Open source, issues welcome.**
+
+**Lightweight, local-first developer tools & AI-native instrumentation built in pure standard libraries.**
+
+我们是来自中国的AI应用小团队——专注让AI在真实场景中发挥作用，普惠每一个人。开源项目，欢迎交个朋友。
+
+基于纯标准库构建的轻量级、本地优先的开发者工具与AI原生仪表盘。
+</div>
