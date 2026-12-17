@@ -8,6 +8,8 @@
 
 ---
 
+![整体流程](docs/images/workflow.png)
+
 ## 它解决什么问题
 
 - AI 生成的用例**又多又虚**：带「若有 / 按产品约定」的拿不准条目，使用者基本都删。→ 主体宁少而真，拿不准的放「补充场景」
@@ -24,6 +26,10 @@
 | 主体 | 需求或使用者确认的口径里**写了预期**的真实业务分支 | 少而真，贴合习惯 |
 | `### 补充场景（待挑选）` | 按 21 个发散角度想出来的、主体没覆盖的 | 越多越好，帮你扩展思路，你自己挑 |
 | `### 大概率不要（仅参考）` | 你总是删的类型（并发连点、理论越权…） | 留作参考，不丢 |
+
+![XMind 三段结构示例](docs/images/xmind.png)
+
+主体、补充场景（待挑选）、大概率不要（仅参考）在 XMind 里的样子（REQ-102 已折叠）。
 
 ## 核心写法（详见 `rules/用例习惯.md`）
 
@@ -109,6 +115,10 @@ python scripts/gen_xmind.py  output/生成用例/xxx_testcase.md     # 转 XMind
 python scripts/convert_xmind_to_excel.py 定稿.xmind              # 转 xlsx，--split 每个需求一个文件
 ```
 
+![lint 自查输出示例](docs/images/lint.png)
+
+对 `examples/lint-demo/待办审批_初稿_testcase.md` 自查会列出必须改的地方；改好的示例 `examples/todo-approval/待办审批_testcase.md` 显示「通过」。
+
 ### 5. 把你的改稿反馈回规则
 
 你在 XMind 里挑选、修改后，把「AI 初稿 vs 你的定稿」里**有规律**的差异总结成几条，写进 `rules/用例习惯.md`（并在变更日志加一行）。这是整套规则越用越贴你的关键。单次偶然的改动不要写。
@@ -122,6 +132,10 @@ python scripts/diff_cases.py --finish <报告.md>               # 学完：记�
 ```
 
 报告列出「改 / 删 / 增 / 挪」和两个附加分支（补充场景、大概率不要）的去向，并给出主体保留率（只算主体，写进 `learn/保留率.md`）。试一下：`examples/habit-learning/`。
+
+![差异报告示例](docs/images/diff.png)
+
+差异报告示例（只截了汇总和 REQ-101 部分）。
 
 ### 先跑一遍示例
 
